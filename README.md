@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Level 1 MERN Stack
 
 A beginner-friendly, cleanly structured baseline MERN stack (React + Vite frontend and Node.js + Express.js backend) configured with `concurrently`, `nodemon`, environment variable templates, and a Vite development proxy.
@@ -220,3 +221,6 @@ git push -u origin main
 ```
 
 > Before committing, verify with `git status` that `node_modules/` and `.env` files are **not** staged.
+=======
+# MERN-1-project
+>>>>>>> f6286242c423cb5db736ff2afcbe70f9b8f895c6
